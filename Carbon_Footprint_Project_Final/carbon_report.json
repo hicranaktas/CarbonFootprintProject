@@ -1,0 +1,82 @@
+{
+  "invoice": {
+    "success": true,
+    "fatura_tipi": "gas",
+    "raw_text": "A D 0 * A 1 0 Ga er Jav 8ac05000o9gg9o SAYIN: Anmi ! Kuilav ADRES: Alaca Mah Kaymaz No:inidk | Woivadin Ai YonkaraiisaR Dairesi:   BOLVADIN No: 591027143/ SÖZLEŞME HESABI: 8000u2870224 TESISAT NO: 5102420654 TÜKETIM NOKTASI: 2002330381 SAYAÇ SERİ NO; 469398 Falura Tarihi: 10.11.2025   Son Ödeme Tarihi: 20.11.2025 Fatura Düzenlemne Saali; 11.24,58 ilk Okuma Tarihi: 08.10.2025   İlk Endeks: 65.623,000 Son Okuma Tarihi: 09.11.2025   Son Endeks: 66.631,000 Sayaçtan Ölçülen Hacimn (ın3) 1.008,00 Düzelmne Kalsayısı 0,90859 Düzetilıniş Tüketim 915,86 Ort.Fiili Ust Is. Deg. Kcallın3 9.233,770 Ont.Fiili Üst Is. Değ . Kwhılı3 10,732 Tükelim Miktarı (Sın3) 923,74 Tüketim Enerji Mik (Kwh) 9.828,58 Ort Per Satış  (TLKwh) 1,77783712 Tüketimn Bedeli 17.473,62 Diğer Bedeller (15 0,00 0,00 Gecikne Bedeli 3.494,72 KDV(%/620) 20.968,34 Fatura TuTaRI 0,00 Alacak lade (2) 0,00 Diğer (3) Önceki Yuvarlamna/Yuvarlama 1,14-/2,20 TOPLAM ÖDENECEK TUTAR 20.965,00 YiRMİBİNDOKUZYÜZALTMIŞSEKİZ TL 0TUZDÖRT Kış Tarife: Ticarethane S#lesme hesan nnnmaraniz ile anlasınalı bankalar (ATM , Internet Vergi [ Vergi | Fiy ( Borç",
+    "tuketim_m3": 923.74,
+    "tutar_tl": 20.965,
+    "fatura_tarihi": "10.11.2025",
+    "donem": "ac0500"
+  },
+  "carbon_footprint": {
+    "success": true,
+    "energy_type": "natural_gas",
+    "consumption": {
+      "value": 923.74,
+      "unit": "m³"
+    },
+    "emissions": {
+      "co2_kg": 1813.3,
+      "co2_ton": 1.813,
+      "emission_factor": 1.963,
+      "uncertainty": {
+        "nominal": 1813.3,
+        "min": 1631.97,
+        "max": 1994.63,
+        "uncertainty_percent": 10.0
+      }
+    },
+    "ghg_protocol": {
+      "scope": "direct_emissions",
+      "category": "Scope 1 - Direct Emissions"
+    },
+    "comparisons": {
+      "trees_needed": 82.4,
+      "car_km_equivalent": 9444.3,
+      "days_of_living": 132.4,
+      "comparisons_text": [
+        "82.4 ağaç 1 yıl boyunca bu emisyonu emer",
+        "9444.3 km araç yolculuğuna denktir",
+        "Ortalama bir kişinin 132.4 günlük ayak izine eşittir"
+      ]
+    },
+    "recommendations": [
+      {
+        "title": "Termostat Ayarı",
+        "description": "1°C düşük sıcaklık %6 tasarruf sağlar",
+        "potential_savings_m3": 55.4244,
+        "potential_savings_co2_kg": 108.7980972
+      },
+      {
+        "title": "Yalıtım İyileştirme",
+        "description": "Pencere ve kapı yalıtımı ile %20-30 tasarruf",
+        "potential_savings_m3": 230.935,
+        "potential_savings_co2_kg": 453.32540500000005
+      },
+      {
+        "title": "Kombi Bakımı",
+        "description": "Yıllık kombi bakımı ile %15 verimlilik artışı",
+        "potential_savings_m3": 138.561,
+        "potential_savings_co2_kg": 271.995243
+      }
+    ],
+    "invoice_data": {
+      "success": true,
+      "fatura_tipi": "gas",
+      "raw_text": "A D 0 * A 1 0 Ga er Jav 8ac05000o9gg9o SAYIN: Anmi ! Kuilav ADRES: Alaca Mah Kaymaz No:inidk | Woivadin Ai YonkaraiisaR Dairesi:   BOLVADIN No: 591027143/ SÖZLEŞME HESABI: 8000u2870224 TESISAT NO: 5102420654 TÜKETIM NOKTASI: 2002330381 SAYAÇ SERİ NO; 469398 Falura Tarihi: 10.11.2025   Son Ödeme Tarihi: 20.11.2025 Fatura Düzenlemne Saali; 11.24,58 ilk Okuma Tarihi: 08.10.2025   İlk Endeks: 65.623,000 Son Okuma Tarihi: 09.11.2025   Son Endeks: 66.631,000 Sayaçtan Ölçülen Hacimn (ın3) 1.008,00 Düzelmne Kalsayısı 0,90859 Düzetilıniş Tüketim 915,86 Ort.Fiili Ust Is. Deg. Kcallın3 9.233,770 Ont.Fiili Üst Is. Değ . Kwhılı3 10,732 Tükelim Miktarı (Sın3) 923,74 Tüketim Enerji Mik (Kwh) 9.828,58 Ort Per Satış  (TLKwh) 1,77783712 Tüketimn Bedeli 17.473,62 Diğer Bedeller (15 0,00 0,00 Gecikne Bedeli 3.494,72 KDV(%/620) 20.968,34 Fatura TuTaRI 0,00 Alacak lade (2) 0,00 Diğer (3) Önceki Yuvarlamna/Yuvarlama 1,14-/2,20 TOPLAM ÖDENECEK TUTAR 20.965,00 YiRMİBİNDOKUZYÜZALTMIŞSEKİZ TL 0TUZDÖRT Kış Tarife: Ticarethane S#lesme hesan nnnmaraniz ile anlasınalı bankalar (ATM , Internet Vergi [ Vergi | Fiy ( Borç",
+      "tuketim_m3": 923.74,
+      "tutar_tl": 20.965,
+      "fatura_tarihi": "10.11.2025",
+      "donem": "ac0500"
+    },
+    "calculation_metadata": {
+      "calculation_date": "2025-12-24T16:24:09.625851",
+      "standard": "ISO 14067:2018",
+      "methodology": "GHG Protocol Corporate Standard",
+      "version": "1.0",
+      "data_quality": "Primary data from utility bills",
+      "geographic_scope": "Turkey",
+      "temporal_scope": "Monthly"
+    }
+  }
+}

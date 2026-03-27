@@ -1,0 +1,48 @@
+# Karbon Ayak İzi Takip Projesi - Python Bağımlılıkları (GÜNCEL)
+
+# Web Framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+
+# OCR ve Görüntü İşleme
+transformers==4.37.0
+torch>=2.0.0  # Güncel sürüm (sürüm kısıtlaması kaldırıldı)
+pillow>=10.0.0
+opencv-python>=4.8.0
+pytesseract==0.3.10
+
+# Veri İşleme ve Analiz
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+
+# API ve İstemciler
+requests>=2.31.0
+httpx>=0.26.0
+
+# Veritabanı
+sqlalchemy>=2.0.0
+psycopg2-binary==2.9.9
+
+# Güvenlik ve Doğrulama
+python-multipart>=0.0.6
+python-jose[cryptography]>=3.3.0
+passlib[bcrypt]>=1.7.4
+
+# Yardımcı Kütüphaneler
+python-dotenv>=1.0.0
+pyyaml>=6.0.0
+
+# Test
+pytest>=8.0.0
+pytest-asyncio>=0.23.0
+
+# Loglama ve İzleme
+loguru>=0.7.0
+
+# Görselleştirme (raporlar için)
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# NOT: Sürüm numaraları esnek tutuldu (>=) böylece güncel sürümler yüklenebilir
